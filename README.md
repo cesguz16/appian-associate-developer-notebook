@@ -11,6 +11,7 @@ Cuaderno abierto de estudio en español para preparar la certificación **Appian
 - Trampas frecuentes de examen y diferencias que conviene no confundir.
 - [`docs/interfaces-101.md`](docs/interfaces-101.md): Interfaces 101, variables, `a!save`, comportamiento, preview, test scenarios y troubleshooting.
 - [`docs/process-modeling.md`](docs/process-modeling.md): Introduction to Process Modeling, nodos, variables, subprocess, seguridad, archiving/deletion y troubleshooting.
+- [`docs/tipos-usuario-roles.md`](docs/tipos-usuario-roles.md): infografía y guía de repaso sobre Basic User, System Administrator y roles de sistema, con ejemplo.
 - [`docs/componentes-visuales.md`](docs/componentes-visuales.md): layouts y componentes visuales, usos y buenas prácticas.
 - [`docs/delivery-methodology.md`](docs/delivery-methodology.md): fases y artefactos de salida, herramientas, arquitectura, roles, DevOps con packages y pruebas automáticas.
 - Notas transcritas y saneadas en [`docs/`](docs/), con las lecturas dudosas marcadas en vez de reconstruidas.

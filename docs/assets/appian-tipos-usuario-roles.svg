@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
+<title id="title">Tipos de usuario y roles en Appian</title><desc id="desc">Infografía de repaso: Basic User frente a System Administrator, roles de sistema y ejemplo con una aplicación de créditos.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}.h{font-weight:700}.small{fill:#475569}</style>
+<rect width="1200" height="1600" fill="#f6f8fc"/><rect width="1200" height="190" fill="#102a56"/>
+<text x="56" y="68" font-size="25" fill="#7dd3fc" text-anchor="start" class="h">APPIAN · SEGURIDAD</text>
+<text x="56" y="128" font-size="54" fill="#ffffff" text-anchor="start" class="h">Tipos de usuario y roles</text>
+<text x="56" y="168" font-size="27" fill="#dbeafe" text-anchor="start" class="">Guía rápida de repaso con ejemplo</text>
+<text x="56" y="258" font-size="34" fill="#172033" text-anchor="start" class="h">1 · Solo hay 2 tipos de usuario</text>
+<rect x="56" y="286" width="528" height="190" rx="24" fill="#e8f4ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="84" y="334" font-size="30" fill="#1d4ed8" text-anchor="start" class="h">BASIC USER</text>
+<text x="84" y="378" font-size="25" fill="#172033" text-anchor="start" class="">Negocio, desarrolladores y soporte.</text>
+<text x="84" y="411" font-size="25" fill="#172033" text-anchor="start" class="">Sin acceso amplio por defecto: se</text>
+<text x="84" y="444" font-size="25" fill="#172033" text-anchor="start" class="">concede con roles y grupos.</text>
+<rect x="616" y="286" width="528" height="190" rx="24" fill="#fff1f2" stroke="#fda4af" stroke-width="2"/>
+<text x="644" y="334" font-size="30" fill="#be123c" text-anchor="start" class="h">SYSTEM ADMINISTRATOR</text>
+<text x="644" y="378" font-size="25" fill="#172033" text-anchor="start" class="">Máximo nivel de plataforma: Admin</text>
+<text x="644" y="411" font-size="25" fill="#172033" text-anchor="start" class="">Console, usuarios, roles y</text>
+<text x="644" y="444" font-size="25" fill="#172033" text-anchor="start" class="">configuración del entorno.</text>
+<text x="56" y="538" font-size="34" fill="#172033" text-anchor="start" class="h">2 · Roles = acceso a zonas de Appian (system groups)</text>
+<rect x="56" y="566" width="528" height="112" rx="24" fill="#ffffff" stroke="#d6deeb" stroke-width="2"/>
+<circle cx="97" cy="607" r="17" fill="#2563eb"/>
+<text x="97" y="614" font-size="20" fill="#ffffff" text-anchor="middle" class="h">1</text>
+<text x="132" y="610" font-size="26" fill="#172033" text-anchor="start" class="h">Application User</text>
+<text x="132" y="640" font-size="22" fill="#475569" text-anchor="start" class="">Tempo, sites e interfaces. Sin</text>
+<text x="132" y="668" font-size="22" fill="#475569" text-anchor="start" class="">Designer.</text>
+<rect x="616" y="566" width="528" height="112" rx="24" fill="#ffffff" stroke="#d6deeb" stroke-width="2"/>
+<circle cx="657" cy="607" r="17" fill="#2563eb"/>
+<text x="657" y="614" font-size="20" fill="#ffffff" text-anchor="middle" class="h">2</text>
+<text x="692" y="610" font-size="26" fill="#172033" text-anchor="start" class="h">Tempo User</text>
+<text x="692" y="640" font-size="22" fill="#475569" text-anchor="start" class="">Acceso específico a Tempo.</text>
+<rect x="56" y="698" width="528" height="112" rx="24" fill="#ffffff" stroke="#d6deeb" stroke-width="2"/>
+<circle cx="97" cy="739" r="17" fill="#2563eb"/>
+<text x="97" y="746" font-size="20" fill="#ffffff" text-anchor="middle" class="h">3</text>
+<text x="132" y="742" font-size="26" fill="#172033" text-anchor="start" class="h">Designer</text>
+<text x="132" y="772" font-size="22" fill="#475569" text-anchor="start" class="">Appian Designer. Para procesos: +</text>
+<text x="132" y="800" font-size="22" fill="#475569" text-anchor="start" class="">Process Model Creators.</text>
+<rect x="616" y="698" width="528" height="112" rx="24" fill="#ffffff" stroke="#d6deeb" stroke-width="2"/>
+<circle cx="657" cy="739" r="17" fill="#2563eb"/>
+<text x="657" y="746" font-size="20" fill="#ffffff" text-anchor="middle" class="h">4</text>
+<text x="692" y="742" font-size="26" fill="#172033" text-anchor="start" class="h">Process HQ User</text>
+<text x="692" y="772" font-size="22" fill="#475569" text-anchor="start" class="">Process HQ; permisos extra para crear</text>
+<text x="692" y="800" font-size="22" fill="#475569" text-anchor="start" class="">informes.</text>
+<rect x="56" y="830" width="528" height="112" rx="24" fill="#ffffff" stroke="#d6deeb" stroke-width="2"/>
+<circle cx="97" cy="871" r="17" fill="#2563eb"/>
+<text x="97" y="878" font-size="20" fill="#ffffff" text-anchor="middle" class="h">5</text>
+<text x="132" y="874" font-size="26" fill="#172033" text-anchor="start" class="h">Data Governor</text>
+<text x="132" y="904" font-size="22" fill="#475569" text-anchor="start" class="">Gobierna record types en Process HQ.</text>
+<rect x="616" y="830" width="528" height="112" rx="24" fill="#ffffff" stroke="#d6deeb" stroke-width="2"/>
+<circle cx="657" cy="871" r="17" fill="#2563eb"/>
+<text x="657" y="878" font-size="20" fill="#ffffff" text-anchor="middle" class="h">6</text>
+<text x="692" y="874" font-size="26" fill="#172033" text-anchor="start" class="h">Service Account</text>
+<text x="692" y="904" font-size="22" fill="#475569" text-anchor="start" class="">Cuenta técnica API/OAuth. No inicia</text>
+<text x="692" y="932" font-size="22" fill="#475569" text-anchor="start" class="">sesión.</text>
+<rect x="56" y="962" width="1088" height="112" rx="24" fill="#ffffff" stroke="#d6deeb" stroke-width="2"/>
+<circle cx="97" cy="1003" r="17" fill="#2563eb"/>
+<text x="97" y="1010" font-size="20" fill="#ffffff" text-anchor="middle" class="h">7</text>
+<text x="132" y="1006" font-size="26" fill="#172033" text-anchor="start" class="h">Database Admin / Editor / Viewer</text>
+<text x="132" y="1036" font-size="22" fill="#475569" text-anchor="start" class="">Solo Appian Cloud: phpMyAdmin.</text>
+<text x="56" y="1122" font-size="34" fill="#172033" text-anchor="start" class="h">3 · Ejemplo: aplicación de créditos (CR)</text>
+<rect x="56" y="1150" width="528" height="134" rx="24" fill="#ffffff" stroke="#d6deeb" stroke-width="2"/>
+<text x="80" y="1188" font-size="25" fill="#172033" text-anchor="start" class="h">Ana · Analista</text>
+<text x="80" y="1220" font-size="21" fill="#1d4ed8" text-anchor="start" class="h">Basic User + Application User + CR</text>
+<text x="80" y="1247" font-size="21" fill="#1d4ed8" text-anchor="start" class="h">Analysts</text>
+<text x="80" y="1276" font-size="20" fill="#475569" text-anchor="start" class="">Usa el site, ve records y completa tareas.</text>
+<rect x="616" y="1150" width="528" height="134" rx="24" fill="#ffffff" stroke="#d6deeb" stroke-width="2"/>
+<text x="640" y="1188" font-size="25" fill="#172033" text-anchor="start" class="h">Luis · Desarrollador</text>
+<text x="640" y="1220" font-size="21" fill="#1d4ed8" text-anchor="start" class="h">Basic User + Designer + Process Model</text>
+<text x="640" y="1247" font-size="21" fill="#1d4ed8" text-anchor="start" class="h">Creators + CR Developers</text>
+<text x="640" y="1276" font-size="20" fill="#475569" text-anchor="start" class="">Construye en DEV. No es System Administrator.</text>
+<rect x="56" y="1304" width="528" height="134" rx="24" fill="#ffffff" stroke="#d6deeb" stroke-width="2"/>
+<text x="80" y="1342" font-size="25" fill="#172033" text-anchor="start" class="h">Marta · Plataforma</text>
+<text x="80" y="1374" font-size="21" fill="#1d4ed8" text-anchor="start" class="h">System Administrator</text>
+<text x="80" y="1403" font-size="20" fill="#475569" text-anchor="start" class="">Administra el entorno y los usuarios.</text>
+<rect x="616" y="1304" width="528" height="134" rx="24" fill="#ffffff" stroke="#d6deeb" stroke-width="2"/>
+<text x="640" y="1342" font-size="25" fill="#172033" text-anchor="start" class="h">Integración externa</text>
+<text x="640" y="1374" font-size="21" fill="#1d4ed8" text-anchor="start" class="h">Service Account + acceso mínimo a la</text>
+<text x="640" y="1401" font-size="21" fill="#1d4ed8" text-anchor="start" class="h">API</text>
+<text x="640" y="1430" font-size="20" fill="#475569" text-anchor="start" class="">Invoca web APIs sin login interactivo.</text>
+<rect x="56" y="1480" width="1088" height="92" rx="24" fill="#102a56" stroke="#102a56" stroke-width="2"/>
+<text x="84" y="1516" font-size="21" fill="#7dd3fc" text-anchor="start" class="h">FÓRMULA PARA RECORDARLO</text>
+<text x="84" y="1552" font-size="26" fill="#ffffff" text-anchor="start" class="h">Tipo de cuenta + rol de sistema + grupo de aplicación = acceso real</text>
+</svg>
