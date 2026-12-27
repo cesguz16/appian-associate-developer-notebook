@@ -9,6 +9,7 @@ Cuaderno abierto de estudio en español para preparar la certificación **Appian
 - Una web estática sencilla (`index.html`, `styles.css`, `app.js`) con capítulos y buscador.
 - Resúmenes de arquitectura, creación de aplicaciones, seguridad, expresiones, record types/Data Fabric, process models, interfaces/SAIL, sites/portals/reporting y un caso práctico.
 - Trampas frecuentes de examen y diferencias que conviene no confundir.
+- [`docs/interfaces-101.md`](docs/interfaces-101.md): Interfaces 101, variables, `a!save`, comportamiento, preview, test scenarios y troubleshooting.
 - [`docs/componentes-visuales.md`](docs/componentes-visuales.md): layouts y componentes visuales, usos y buenas prácticas.
 - [`docs/delivery-methodology.md`](docs/delivery-methodology.md): fases y artefactos de salida, herramientas, arquitectura, roles, DevOps con packages y pruebas automáticas.
 - Notas transcritas y saneadas en [`docs/`](docs/), con las lecturas dudosas marcadas en vez de reconstruidas.
