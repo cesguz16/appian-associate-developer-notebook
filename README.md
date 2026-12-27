@@ -1,0 +1,37 @@
+# Cuaderno Appian Associate Developer
+
+Cuaderno abierto de estudio en español para preparar la certificación **Appian Associate Developer**, construido a partir de notas de estudio y complementado con enlaces a la documentación oficial de Appian.
+
+> Proyecto comunitario y no oficial. No está afiliado a Appian. Contrasta siempre cualquier detalle con la documentación oficial enlazada.
+
+## Qué contiene
+
+- Una web estática sencilla (`index.html`, `styles.css`, `app.js`) con capítulos y buscador.
+- Resúmenes de arquitectura, creación de aplicaciones, seguridad, expresiones, record types/Data Fabric, process models, interfaces/SAIL, sites/portals/reporting y un caso práctico.
+- Trampas frecuentes de examen y diferencias que conviene no confundir.
+- [`docs/componentes-visuales.md`](docs/componentes-visuales.md): layouts y componentes visuales, usos y buenas prácticas.
+- Notas transcritas y saneadas en [`docs/`](docs/), con las lecturas dudosas marcadas en vez de reconstruidas.
+
+## Cómo verlo
+
+Abre `index.html` directamente en el navegador: no necesita servidor ni instalación. También puede publicarse tal cual con GitHub Pages desde la raíz del repositorio.
+
+## Quiero tu feedback
+
+Este cuaderno busca mejorar con la comunidad. Especialmente útil:
+
+- Correcciones de conceptos o matices que falten.
+- Ejemplos prácticos y preguntas tipo examen (sin copiar preguntas oficiales ni material protegido).
+- Enlaces a documentación oficial más actuales.
+- Mejoras de claridad, accesibilidad o navegación.
+- Nuevos capítulos cuando el tema esté contrastado con fuentes oficiales.
+
+Abre un *issue* contando qué capítulo revisarías y por qué, o envía un *pull request* siguiendo [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+## Fuentes
+
+Las afirmaciones proceden de las notas transcritas incluidas en `docs/` y de los enlaces oficiales de Appian citados en cada capítulo. Lo que no se pudo leer con seguridad está marcado como dudoso.
+
+## Licencia
+
+Todavía no se ha elegido una licencia para este repositorio.
