@@ -13,6 +13,7 @@ Cuaderno abierto de estudio en español para preparar la certificación **Appian
 - [`docs/process-modeling.md`](docs/process-modeling.md): Introduction to Process Modeling, nodos, variables, subprocess, seguridad, archiving/deletion y troubleshooting.
 - [`docs/step-by-step-3.md`](docs/step-by-step-3.md): Build an Application: Step-by-Step #3, generación de record actions Create/Update/Delete, Parameter y Context, XOR de cancelación, Write Records, record events y View and Action Security.
 - [`docs/appian-ai.md`](docs/appian-ai.md): Appian AI, tareas deterministas frente a dinámicas, AI skills, AI agents (process agent y chat agent), DocCenter y nodos de proceso relacionados.
+- [`docs/sites-and-portals.md`](docs/sites-and-portals.md): Build User Experiences: Sites and Portals, site frente a portal, arquitectura y seguridad del site, navegación y branding, Portal Fundamentals, service accounts y troubleshooting.
 - [`docs/tipos-usuario-roles.md`](docs/tipos-usuario-roles.md): infografía y guía de repaso sobre Basic User, System Administrator y roles de sistema, con ejemplo.
 - [`docs/componentes-visuales.md`](docs/componentes-visuales.md): layouts y componentes visuales, usos y buenas prácticas.
 - [`docs/delivery-methodology.md`](docs/delivery-methodology.md): fases y artefactos de salida, herramientas, arquitectura, roles, DevOps con packages y pruebas automáticas.
